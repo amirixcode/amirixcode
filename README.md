@@ -59,7 +59,7 @@ Docker      █████████░░░ 75%
 
 
 ## 🔗 Connections
-GitHub   -> https://instagram.com/amirixcode     
+GitHub   -> https://github.com/amirixcode     
       instagram  -> https://instagram.com/amirix_code   
  x -> https://x.com/Amirixcode
 
