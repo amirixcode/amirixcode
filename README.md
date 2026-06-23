@@ -43,11 +43,10 @@ Docker      █████████░░░ 75%
 
 ## 📂 Projects
 
-/project-01
-/project-02
-/project-03
-/project-04
-
+- [🎲 Random Dice Game](https://github.com/amirixcode/Project-2-Random-Dice-First-Coding-)
+- [Project 02 - Coming Soon]()
+- [Project 03 - Coming Soon]()
+- [Project 04 - Coming Soon]()
 ---
 
 ## 📊 GitHub Statistics
