@@ -1,71 +1,43 @@
-<h1 align="center">💻welcome to my GitHub profile</h1>
+<img src="./amirix-terminal.svg" width="100%" alt="AmirixCode — Web developer · Interactive 3D" />
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=root%40github%3A~%24+whoami;AmirReza;Python+Developer;Linux+Enthusiast;Open+Source+Contributor" />
-</p>
+<h2 align="center">AmirReza Seyed Rahmani · امیررضا سید رحمانی</h2>
 
----
+<p align="center">I build bilingual websites for small businesses and turn familiar places and stories into interactive 3D experiences on the web.</p>
+<p dir="rtl" align="center">دانشجوی مهندسی کامپیوتر در تبریزم. برای کسب‌وکارهای کوچک سایت دوزبانه می‌سازم و با طراحی سه‌بعدی، مکان‌ها و داستان‌های آشنا رو به تجربه‌های تعاملی تبدیل می‌کنم.</p>
 
-## 🖥️ System Information
+<p align="center"><a href="https://amirixcode.ir/"><b>Portfolio · نمونه‌کارها</b></a>　 /　 <a href="https://amirixcode.ir/request-project/"><b>Start a project · سفارش سایت</b></a>　 /　 <a href="https://www.instagram.com/amirix_code/">Instagram</a>　 /　 <a href="https://x.com/Amirixcode">X</a></p>
 
-$ whoami
-AmirReza Rahmani
+## Live demos · تجربه‌های تعاملی
 
-$ role
-Full-Stack Developer
+### 01　Yadegar-e Imam · ورزشگاه یادگار امام تبریز
 
-$ location
-iran
+Pick a seat in a 3D stadium and compare the view from nearby seats. An independent prototype with simulated reservations.
 
-$ status
-Available for coding
+<p dir="rtl">قبل از انتخاب جایگاه، زمین رو از زاویهٔ صندلی خودت ببین و با صندلی‌های کناری مقایسه کن. این دمو غیررسمیه و رزروها آزمایشی‌ان.</p>
 
-$ currently_learning
-Python
-Linux
-Cyber Security
+**[▶ Try the stadium · انتخاب صندلی](https://amirixcode.github.io/yadegar-imam-demo/)**　 /　 [Source · کد پروژه](https://github.com/amirixcode/yadegar-imam-demo)
 
----
+### 02　Hayedeh Eternal Voice · صدای جاودانهٔ هایده
 
-## ⚡ Skills
+Explore a virtual concert hall and scroll through an interactive gallery dedicated to Hayedeh’s life and music.
 
-Python      ████████████ 100%
+<p dir="rtl">وارد سالن مجازی شو، زاویهٔ صحنه رو تغییر بده و در گالری تعاملی، روایت زندگی و آثار هایده رو دنبال کن.</p>
 
-Linux       ███████████░ 90%
+**[▶ Enter the hall · ورود به سالن](https://amirixcode.github.io/hayedeh-eternal-voice/)**　 /　 [Source · کد پروژه](https://github.com/amirixcode/hayedeh-eternal-voice)
 
-Networking  ██████████░░ 80%
+## Toolkit · ابزارهای من
 
-Git         ███████████░ 90%
+~~~console
+amirix@tabriz:~$ ls skills/
+frontend    HTML   CSS   JavaScript   React
+backend     Python   Django
+tools       Git   Linux   Docker   Figma
+~~~
 
-Docker      █████████░░░ 75%
+[Random Dice · اولین پروژهٔ دانشگاهی من با پایتون](https://github.com/amirixcode/Project-2-Random-Dice-First-Coding-)
 
----
+## GitHub activity · فعالیت در گیت‌هاب
 
-## 📂 Projects
+[![AmirixCode contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=amirixcode&bg_color=090e10&color=a2ff71&line=a2ff71&point=ffffff&area=true&hide_border=true&hide_title=true)](https://github.com/amirixcode#year-list-container)
 
-- [🎲 Random Dice Game](https://github.com/amirixcode/Project-2-Random-Dice-First-Coding-)
-- [Project 02 - Coming Soon]()
-- [Project 03 - Coming Soon]()
-- [Project 04 - Coming Soon]()
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=chartreuse-dark\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=chartreuse-dark\&hide_border=true)
-
-
-
-## 🔗 Connections
-GitHub   -> https://github.com/amirixcode     
-      instagram  -> https://instagram.com/amirix_code   
- x -> https://x.com/Amirixcode
-
----
-
-root@github:~$ echo "Happy Coding 🚀"
-```
-
-```
-```
+[All repositories · همهٔ مخزن‌ها](https://github.com/amirixcode?tab=repositories)　 /　 [Contribution history · سابقهٔ فعالیت](https://github.com/amirixcode#year-list-container)
