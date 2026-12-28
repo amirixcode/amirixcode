@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="218" viewBox="0 0 960 218" role="img" aria-label="AmirixCode — Web developer, Tabriz">
+<defs>
+<radialGradient id="glow"><stop stop-color="#214323"/><stop offset="1" stop-color="#090e10"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8fff91" opacity=".14"/></pattern>
+<clipPath id="typing"><rect class="line" y="134" x="46" width="520" height="42"/></clipPath>
+<style>
+@keyframes type{0%,7%{width:0}55%,88%{width:475px}100%{width:0}}
+@keyframes flow{to{stroke-dashoffset:-240}}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:no-preference){.line{animation:type 7s steps(34,end) infinite}.pulse{animation:flow 4s linear infinite}.led{animation:blink 1.8s infinite}}
+</style>
+<path id="wire" d="M578 48h72l46 46h32m-155 70h58l34-34h63m85-44h48l39-39h35m-113 83h40l35 35h46M745 0v34l22 22m26 111v51"/>
+</defs>
+<rect width="960" height="218" rx="18" fill="#090e10"/>
+<circle cx="780" cy="109" r="109" fill="url(#glow)"/>
+<rect width="960" height="218" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#39633b" stroke-width="2"><use xlink:href="#wire"/><use xlink:href="#wire" class="pulse" stroke="#a2ff71" stroke-dasharray="18 222"/></g>
+<g fill="#a2ff71"><circle cx="49" cy="41" r="5" class="led"/><circle cx="578" cy="48" r="4"/><circle cx="573" cy="164" r="4"/><circle cx="935" cy="47" r="4"/><circle cx="943" cy="165" r="4"/></g>
+<text x="66" y="47" fill="#a4bdac" font-family="monospace" font-size="18">amirix@tabriz:~$ whoami</text>
+<text x="42" y="119" fill="#f3f8f6" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-3">Amirix<tspan fill="#a2ff71">Code</tspan></text>
+<text x="46" y="165" fill="#a2ff71" font-family="monospace" font-size="23" clip-path="url(#typing)">&gt; Web developer · Interactive 3D _</text>
+<path d="M714 164 769 54h20l55 110h-27l-38-79-38 79Z" fill="#a2ff71"/>
+<path d="M764 148h30l-15-30Z" fill="#f3f8f6"/>
+</svg>
